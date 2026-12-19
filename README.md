@@ -13,7 +13,7 @@
 ---
 
 ### About me
-I work across the digital chip flow: microarchitecture and RTL in SystemVerilog, UVM-based functional verification, and RTL-to-layout implementation in Cadence Genus and Innovus, plus full-custom layout in Virtuoso. Every project here has a self-checking testbench, a synthesis report and a write-up of the design decisions.
+I work across the digital chip flow: microarchitecture and RTL in SystemVerilog, UVM-based functional verification, and RTL-to-layout implementation in Cadence Genus and Innovus, plus full-custom layout in Virtuoso. Each project is documented with its verification or simulation results and the reasoning behind its design decisions.
 
 ### Featured projects
 
