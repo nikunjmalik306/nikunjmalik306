@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/nikunjmalik306"><img src="https://img.shields.io/badge/LinkedIn-nikunjmalik306-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
   <a href="mailto:nikunjmalikkrm@gmail.com"><img src="https://img.shields.io/badge/Email-nikunjmalikkrm%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/Open%20to-2027%20Hardware%20Internships-2ea44f?style=flat">
+  <img src="https://img.shields.io/badge/Open%20to-2027%20Internships-2ea44f?style=flat">
 </p>
 
 ---
@@ -25,6 +25,14 @@ I work across the digital chip flow: microarchitecture and RTL in SystemVerilog,
 | [**AXI4-Stream Image Filter Accelerator**](https://github.com/nikunjmalik306/axis-image-filter-accelerator) | 1 pixel/cycle Sobel/Gaussian engine with line buffers, skid buffer and clock gating; bit-exact against a Python golden model | SystemVerilog, Yosys, Python |
 | [**Full-Custom CMOS Inverter (GPDK 90nm)**](https://github.com/nikunjmalik306/cmos-inverter-cadence-virtuoso) | Sizing, VTC and noise margins, DRC/LVS-clean layout and RCX extraction | Virtuoso, Spectre, Assura |
 | [**p-MOSFET TCAD Characterization**](https://github.com/nikunjmalik306/pmos-tcad-characterization) | Id–Vg/Id–Vd, C–V and channel-length scaling (Vth roll-off, DIBL) | Synopsys Sentaurus, Python |
+
+### Software & data projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [**Technology Risk Register**](https://github.com/nikunjmalik306/technology-risk-register) | REST API that logs risks, scores them on a 5×5 likelihood-impact matrix and reports counts by level and status | Python, FastAPI, SQLite |
+| [**Stress & Sleep Analysis**](https://github.com/nikunjmalik306/Stress-Sleep-Analysis) | Wearable and sleep data from 49 participants, 14 features and an XGBoost pipeline for highly imbalanced data | Python, Pandas, Scikit-learn, XGBoost |
+| [**SeatBeltGuard**](https://github.com/nikunjmalik306/SeatBeltGuard) | Real-time seat belt detection on Raspberry Pi 5 with event logging and a live dashboard | YOLOv8, ONNX Runtime, FastAPI, Streamlit |
 
 ### Toolbox
 **HDL & Verification:** SystemVerilog · Verilog · UVM 1.2 · SVA · Functional Coverage<br>
